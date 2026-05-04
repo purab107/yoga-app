@@ -34,3 +34,9 @@ build/
 # Backend
 backend/.env
 backend/uploads/
+
+# Large model files (use Git LFS or store separately)
+model_prep/
+*.pb
+*.h5
+*.tflite
